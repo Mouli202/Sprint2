@@ -1,0 +1,101 @@
+package com.calltaxi.pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.Select;
+
+public class BookingPage {
+
+    private WebDriver driver;
+
+    public BookingPage(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    // Locators
+    private By nameField = By.id("fullname");
+    private By phoneField = By.id("phonenumber");
+    private By emailField = By.id("email");
+    private By longTripRadio = By.id("long");
+    private By localTripRadio = By.id("local");
+    private By cabSelect = By.id("cabselect");
+    private By cabType = By.id("cabType");
+    private By pickupDate = By.id("pickupdate");
+    private By pickupTime = By.id("pickuptime");
+    private By passengerCount = By.id("passenger");
+    private By oneWayCheckbox = By.id("oneway");
+    private By roundTripCheckbox = By.id("roundtrip");
+    private By bookNowBtn = By.id("submitted");
+    private By confirmMsg = By.id("confirm");
+
+    private By emailError = By.id("invalidemail");
+
+    // Actions
+    public void enterFullName(String name) {
+        driver.findElement(nameField).clear();
+        driver.findElement(nameField).sendKeys(name);
+    }
+
+    public void enterPhone(String phone) {
+        driver.findElement(phoneField).clear();
+        driver.findElement(phoneField).sendKeys(phone);
+    }
+
+    public void enterEmail(String email) {
+        driver.findElement(emailField).clear();
+        driver.findElement(emailField).sendKeys(email);
+    }
+
+    public void selectTrip(String type) {
+        if (type.equalsIgnoreCase("long")) {
+            driver.findElement(longTripRadio).click();
+        } else {
+            driver.findElement(localTripRadio).click();
+        }
+    }
+
+    public void selectCab(String cab) {
+        Select select = new Select(driver.findElement(cabSelect));
+        select.selectByVisibleText(cab);
+    }
+
+    public void selectCabType(String type) {
+        Select select = new Select(driver.findElement(cabType));
+        select.selectByVisibleText(type);
+    }
+
+    public void enterPickupDate(String date) {
+        driver.findElement(pickupDate).clear();
+        driver.findElement(pickupDate).sendKeys(date);
+    }
+
+    public void enterPickupTime(String time) {
+        driver.findElement(pickupTime).clear();
+        driver.findElement(pickupTime).sendKeys(time);
+    }
+
+    public void selectPassengerCount(String count) {
+        Select select = new Select(driver.findElement(passengerCount));
+        select.selectByVisibleText(count);
+    }
+
+    public void chooseTripType(String type) {
+        if (type.equalsIgnoreCase("oneway")) {
+            driver.findElement(oneWayCheckbox).click();
+        } else {
+            driver.findElement(roundTripCheckbox).click();
+        }
+    }
+
+    public void clickBookNow() {
+        driver.findElement(bookNowBtn).click();
+    }
+
+    public String getConfirmationMessage() {
+        return driver.findElement(confirmMsg).getText();
+    }
+
+    public String getEmailError() {
+        return driver.findElement(emailError).getText();
+    }
+}

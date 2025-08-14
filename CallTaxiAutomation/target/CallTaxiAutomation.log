@@ -1,0 +1,1754 @@
+2025-07-27 11:54:29 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 11:54:29 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:54:29 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:54:29 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:54:29 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:54:29 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:54:29 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:54:29 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:54:29 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:54:29 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:54:29 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:54:29 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 11:54:30 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-27 11:54:30 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:54:30 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:54:30 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:54:30 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:54:30 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:54:31 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:54:31 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:54:31 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:54:31 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:54:31 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:54:32 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-27 11:54:32 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:54:32 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:54:32 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:54:32 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:54:32 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:54:32 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:54:32 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:54:32 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:54:32 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:54:32 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:54:32 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:54:34 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:54:34 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:54:34 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-27 11:54:34 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:54:34 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:54:34 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:54:34 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:54:34 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:54:34 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:54:34 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:54:34 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:54:34 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:54:35 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:54:35 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-27 11:54:35 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:54:35 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:54:35 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:54:35 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:54:36 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:54:36 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:54:36 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:54:36 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:54:36 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:54:36 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:54:37 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:54:37 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:54:37 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:54:37 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:54:37 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:54:37 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:54:37 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:54:37 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-27 11:54:37 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:54:37 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:54:38 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:54:38 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:54:39 INFO  BookingPage:73 - Entered Full Name: Rohan
+2025-07-27 11:54:39 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:54:39 INFO  BookingPage:95 - Entered Email: rohan@test.com
+2025-07-27 11:54:39 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:54:39 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:54:39 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:54:39 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:54:39 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:54:39 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:54:39 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:54:40 INFO  BookingPage:73 - Entered Full Name: Aman
+2025-07-27 11:54:40 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:54:40 INFO  BookingPage:95 - Entered Email: aman@test.com
+2025-07-27 11:54:40 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 11:54:40 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:54:41 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:54:41 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:54:41 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:54:41 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:54:41 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:54:42 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 11:54:42 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-27 11:54:42 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:54:42 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:54:42 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:54:42 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:54:42 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-27 11:54:42 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-27 11:54:42 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:54:42 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:54:42 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:54:43 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 11:54:44 INFO  BookingPage:73 - Entered Full Name: Aditya
+2025-07-27 11:54:44 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-27 11:54:44 WARN  BookingPage:97 - Email is empty or null
+2025-07-27 11:54:44 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 11:54:44 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-27 11:54:44 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-27 11:54:44 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-27 11:54:44 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-27 11:54:44 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-27 11:54:44 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-27 11:54:44 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:54:44 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-27 11:55:59 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 11:55:59 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:56:00 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:56:00 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:56:00 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:56:00 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:56:00 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:56:00 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:56:00 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:56:00 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:56:00 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:56:00 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 11:56:01 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-27 11:56:01 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:56:01 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:56:01 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:56:01 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:56:01 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:56:01 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:56:01 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:56:01 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:56:01 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:56:01 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:56:02 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-27 11:56:03 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:56:03 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:56:03 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:56:03 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:56:03 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:56:03 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:56:03 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:56:03 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:56:03 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:56:03 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:56:03 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:56:04 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:56:04 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:56:04 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-27 11:56:04 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:56:04 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:56:05 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:56:05 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:56:05 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:56:05 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:56:05 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:56:05 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:56:05 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:56:06 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:56:06 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-27 11:56:06 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:56:06 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:56:06 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:56:06 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:56:06 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:56:06 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:56:06 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:56:06 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:56:06 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:56:07 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:56:08 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:56:08 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:56:08 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:56:08 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:56:08 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:56:08 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:56:08 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:56:08 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-27 11:56:08 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:56:08 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:56:08 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:56:08 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:56:09 INFO  BookingPage:73 - Entered Full Name: Rohan
+2025-07-27 11:56:09 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:56:10 INFO  BookingPage:95 - Entered Email: rohan@test.com
+2025-07-27 11:56:10 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:56:10 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:56:10 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:56:10 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:56:10 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:56:10 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:56:10 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:56:11 INFO  BookingPage:73 - Entered Full Name: Aman
+2025-07-27 11:56:11 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:56:11 INFO  BookingPage:95 - Entered Email: aman@test.com
+2025-07-27 11:56:11 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 11:56:11 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:56:11 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:56:11 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:56:11 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:56:11 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:56:11 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:56:13 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 11:56:13 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-27 11:56:13 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:56:13 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:56:13 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:56:13 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:56:13 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-27 11:56:13 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-27 11:56:13 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:56:13 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:56:13 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:56:13 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 11:56:14 INFO  BookingPage:73 - Entered Full Name: Aditya
+2025-07-27 11:56:14 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-27 11:56:14 WARN  BookingPage:97 - Email is empty or null
+2025-07-27 11:56:14 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 11:56:14 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-27 11:56:14 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-27 11:56:14 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-27 11:56:14 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-27 11:56:14 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-27 11:56:15 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-27 11:56:15 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:56:15 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-27 11:56:16 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-27 11:56:16 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-27 11:56:16 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-27 11:56:17 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-27 11:56:17 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-27 11:56:17 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-27 11:56:18 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-27 11:56:18 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-27 11:56:18 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-27 11:56:19 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-27 11:56:19 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-27 11:56:19 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html
+2025-07-27 11:57:27 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 11:57:27 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:57:27 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:57:27 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:57:28 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:57:28 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:57:28 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:57:28 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:57:28 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:57:28 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:57:28 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:57:28 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 11:57:29 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-27 11:57:29 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:57:29 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:57:29 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:57:29 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:57:29 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:57:29 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:57:29 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:57:29 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:57:29 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:57:29 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:57:30 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-27 11:57:30 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:57:31 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:57:31 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:57:31 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:57:31 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:57:31 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:57:31 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:57:31 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:57:31 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:57:31 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:57:31 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:57:32 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:57:32 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:57:32 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-27 11:57:32 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:57:32 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:57:32 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:57:33 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:57:33 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:57:33 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:57:33 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:57:33 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:57:33 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:57:34 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:57:34 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-27 11:57:34 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:57:34 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:57:34 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:57:34 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:57:34 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:57:34 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:57:34 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:57:34 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:57:34 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:57:35 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:57:36 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:57:36 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:57:36 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:57:36 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:57:36 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:57:36 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:57:36 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:57:36 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-27 11:57:36 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:57:36 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:57:36 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:57:36 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:57:37 INFO  BookingPage:73 - Entered Full Name: Rohan
+2025-07-27 11:57:37 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:57:38 INFO  BookingPage:95 - Entered Email: rohan@test.com
+2025-07-27 11:57:38 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:57:38 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:57:38 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:57:38 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:57:38 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:57:38 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:57:38 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:57:39 INFO  BookingPage:73 - Entered Full Name: Aman
+2025-07-27 11:57:39 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:57:39 INFO  BookingPage:95 - Entered Email: aman@test.com
+2025-07-27 11:57:39 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 11:57:39 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:57:39 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:57:39 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:57:39 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:57:39 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:57:39 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:57:41 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 11:57:41 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-27 11:57:41 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:57:41 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:57:41 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:57:41 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:57:41 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-27 11:57:41 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-27 11:57:41 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:57:41 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:57:41 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:57:41 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 11:57:42 INFO  BookingPage:73 - Entered Full Name: Aditya
+2025-07-27 11:57:42 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-27 11:57:42 WARN  BookingPage:97 - Email is empty or null
+2025-07-27 11:57:42 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 11:57:42 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-27 11:57:42 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-27 11:57:42 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-27 11:57:43 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-27 11:57:43 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-27 11:57:43 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-27 11:57:43 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:57:43 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-27 11:58:37 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 11:58:37 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:58:37 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:58:37 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:58:37 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:58:37 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:58:37 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:58:37 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:58:37 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:58:37 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:58:37 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:58:37 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 11:58:38 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-27 11:58:38 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:58:38 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:58:38 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:58:39 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:58:39 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:58:39 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:58:39 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:58:39 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:58:39 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:58:39 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:58:40 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-27 11:58:40 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:58:40 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:58:40 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:58:40 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:58:40 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:58:40 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:58:40 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:58:40 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:58:40 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:58:40 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:58:40 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:58:42 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:58:42 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:58:42 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-27 11:58:42 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:58:42 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:58:42 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:58:42 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:58:42 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:58:42 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:58:42 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:58:42 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:58:42 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:58:43 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:58:43 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-27 11:58:43 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:58:44 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:58:44 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:58:44 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:58:44 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:58:44 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:58:44 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:58:44 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:58:44 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:58:44 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:58:45 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 11:58:45 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:58:45 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 11:58:45 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:58:45 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:58:45 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:58:45 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 11:58:45 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-27 11:58:46 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:58:46 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:58:46 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:58:46 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-27 11:58:47 INFO  BookingPage:73 - Entered Full Name: Rohan
+2025-07-27 11:58:47 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:58:47 INFO  BookingPage:95 - Entered Email: rohan@test.com
+2025-07-27 11:58:47 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:58:47 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:58:47 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:58:47 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:58:47 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:58:47 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:58:47 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:58:48 INFO  BookingPage:73 - Entered Full Name: Aman
+2025-07-27 11:58:48 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 11:58:48 INFO  BookingPage:95 - Entered Email: aman@test.com
+2025-07-27 11:58:49 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 11:58:49 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:58:49 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:58:49 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 11:58:49 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 11:58:49 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:58:49 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:58:50 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 11:58:50 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-27 11:58:50 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 11:58:50 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 11:58:50 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 11:58:50 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 11:58:50 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-27 11:58:50 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-27 11:58:51 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 11:58:51 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 11:58:51 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:58:51 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 11:58:52 INFO  BookingPage:73 - Entered Full Name: Aditya
+2025-07-27 11:58:52 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-27 11:58:52 WARN  BookingPage:97 - Email is empty or null
+2025-07-27 11:58:52 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 11:58:52 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-27 11:58:52 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-27 11:58:52 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-27 11:58:52 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-27 11:58:52 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-27 11:58:52 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-27 11:58:52 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 11:58:52 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-27 11:58:53 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-27 11:58:53 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-27 11:58:53 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-27 11:58:54 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-27 11:58:54 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-27 11:58:54 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-27 11:58:56 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-27 11:58:56 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-27 11:58:56 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-27 11:58:57 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-27 11:58:57 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-27 11:58:57 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html
+2025-07-27 12:01:39 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 12:01:39 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:01:39 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 12:01:39 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:01:39 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:01:39 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:01:39 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:01:39 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:01:39 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:01:39 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:01:39 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:01:39 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 12:01:40 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-27 12:01:40 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:01:40 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 12:01:40 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:01:41 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:01:41 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:01:41 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:01:41 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:01:41 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:01:41 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:01:41 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:01:42 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-27 12:01:42 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:01:42 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 12:01:42 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:01:42 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:01:42 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:01:42 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:01:42 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:01:42 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:01:42 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:01:42 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:01:42 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:01:44 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 12:01:44 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:01:44 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-27 12:01:44 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:01:44 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:01:44 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:01:44 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:01:44 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:01:44 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:01:44 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:01:44 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:01:44 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:01:45 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 12:01:45 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-27 12:01:45 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 12:01:45 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:01:46 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:01:46 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:01:46 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:01:46 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:01:46 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:01:46 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:01:46 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:01:46 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:01:47 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 12:01:47 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:01:47 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 12:01:47 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:01:47 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:01:47 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:01:47 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:01:47 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-27 12:01:47 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:01:47 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:01:47 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:01:48 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:01:49 INFO  BookingPage:73 - Entered Full Name: Rohan
+2025-07-27 12:01:49 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:01:49 INFO  BookingPage:95 - Entered Email: rohan@test.com
+2025-07-27 12:01:49 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:01:49 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:01:49 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:01:49 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:01:49 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:01:49 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:01:49 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:01:50 INFO  BookingPage:73 - Entered Full Name: Aman
+2025-07-27 12:01:50 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:01:50 INFO  BookingPage:95 - Entered Email: aman@test.com
+2025-07-27 12:01:50 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 12:01:50 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:01:50 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:01:50 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:01:51 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:01:51 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:01:51 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:01:52 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 12:01:52 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-27 12:01:52 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 12:01:52 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:01:52 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:01:52 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:01:52 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-27 12:01:52 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-27 12:01:52 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:01:52 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:01:52 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:01:52 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 12:01:53 INFO  BookingPage:73 - Entered Full Name: Aditya
+2025-07-27 12:01:54 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-27 12:01:54 WARN  BookingPage:97 - Email is empty or null
+2025-07-27 12:01:54 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 12:01:54 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-27 12:01:54 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-27 12:01:54 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-27 12:01:54 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-27 12:01:54 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-27 12:01:54 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-27 12:01:54 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:01:54 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-27 12:01:55 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-27 12:01:55 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-27 12:01:55 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-27 12:01:56 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-27 12:01:56 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-27 12:01:56 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-27 12:01:57 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-27 12:01:57 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-27 12:01:58 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-27 12:01:59 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-27 12:01:59 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-27 12:01:59 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html
+2025-07-27 12:02:18 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 12:02:18 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:02:18 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 12:02:18 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:02:18 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:02:18 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:02:18 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:02:18 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:02:18 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:02:19 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:02:19 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:02:19 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 12:02:20 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-27 12:02:20 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:02:20 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 12:02:20 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:02:20 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:02:20 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:02:20 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:02:20 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:02:20 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:02:20 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:02:20 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:02:21 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-27 12:02:21 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:02:21 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 12:02:21 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:02:21 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:02:21 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:02:21 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:02:21 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:02:22 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:02:22 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:02:22 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:02:22 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:02:23 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 12:02:23 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:02:23 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-27 12:02:23 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:02:23 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:02:23 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:02:23 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:02:23 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:02:23 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:02:23 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:02:23 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:02:23 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:02:25 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 12:02:25 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-27 12:02:25 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 12:02:25 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:02:25 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:02:25 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:02:25 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:02:25 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:02:25 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:02:25 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:02:25 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:02:25 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:02:26 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 12:02:26 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:02:26 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 12:02:26 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:02:26 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:02:26 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:02:26 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:02:27 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-27 12:02:27 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:02:27 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:02:27 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:02:27 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:02:28 INFO  BookingPage:73 - Entered Full Name: Rohan
+2025-07-27 12:02:28 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:02:28 INFO  BookingPage:95 - Entered Email: rohan@test.com
+2025-07-27 12:02:28 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:02:28 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:02:28 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:02:28 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:02:28 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:02:28 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:02:28 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:02:29 INFO  BookingPage:73 - Entered Full Name: Aman
+2025-07-27 12:02:29 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:02:29 INFO  BookingPage:95 - Entered Email: aman@test.com
+2025-07-27 12:02:29 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 12:02:29 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:02:29 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:02:30 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:02:30 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:02:30 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:02:30 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:02:31 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 12:02:31 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-27 12:02:31 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 12:02:31 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:02:31 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:02:31 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:02:31 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-27 12:02:31 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-27 12:02:31 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:02:31 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:02:31 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:02:31 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 12:02:32 INFO  BookingPage:73 - Entered Full Name: Aditya
+2025-07-27 12:02:33 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-27 12:02:33 WARN  BookingPage:97 - Email is empty or null
+2025-07-27 12:02:33 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 12:02:33 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-27 12:02:33 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-27 12:02:33 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-27 12:02:33 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-27 12:02:33 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-27 12:02:33 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-27 12:02:33 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:02:33 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-27 12:02:34 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-27 12:02:34 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-27 12:02:34 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-27 12:02:35 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-27 12:02:35 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-27 12:02:35 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-27 12:02:36 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-27 12:02:36 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-27 12:02:37 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-27 12:02:37 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-27 12:02:38 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-27 12:02:38 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html
+2025-07-27 12:03:48 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 12:03:48 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:03:48 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 12:03:48 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:03:48 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:03:48 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:03:48 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:03:48 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:03:48 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:03:48 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:03:48 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:03:48 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 12:03:49 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-27 12:03:50 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:03:50 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 12:03:50 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:03:50 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:03:50 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:03:50 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:03:50 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:03:50 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:03:50 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:03:50 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:03:51 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-27 12:03:51 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:03:51 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 12:03:51 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:03:51 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:03:51 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:03:51 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:03:51 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:03:51 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:03:51 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:03:51 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:03:52 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:03:53 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 12:03:53 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:03:53 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-27 12:03:53 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:03:53 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:03:53 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:03:53 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:03:53 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:03:53 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:03:53 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:03:53 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:03:53 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:03:54 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 12:03:55 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-27 12:03:55 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 12:03:55 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:03:55 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:03:55 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:03:55 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:03:55 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:03:55 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:03:55 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:03:55 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:03:55 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:03:56 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 12:03:56 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:03:56 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 12:03:56 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:03:56 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:03:56 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:03:57 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 12:03:57 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-27 12:03:57 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:03:57 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:03:57 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:03:57 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-27 12:03:58 INFO  BookingPage:73 - Entered Full Name: Rohan
+2025-07-27 12:03:58 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:03:58 INFO  BookingPage:95 - Entered Email: rohan@test.com
+2025-07-27 12:03:58 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:03:58 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:03:58 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:03:58 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:03:58 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:03:58 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:03:58 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:03:59 INFO  BookingPage:73 - Entered Full Name: Aman
+2025-07-27 12:03:59 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 12:04:00 INFO  BookingPage:95 - Entered Email: aman@test.com
+2025-07-27 12:04:00 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 12:04:00 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:04:00 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:04:00 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 12:04:00 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 12:04:00 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:04:00 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:04:01 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 12:04:01 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-27 12:04:01 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 12:04:01 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 12:04:01 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 12:04:01 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 12:04:01 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-27 12:04:02 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-27 12:04:02 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 12:04:02 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 12:04:02 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:04:02 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 12:04:03 INFO  BookingPage:73 - Entered Full Name: Aditya
+2025-07-27 12:04:03 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-27 12:04:03 WARN  BookingPage:97 - Email is empty or null
+2025-07-27 12:04:03 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 12:04:03 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-27 12:04:03 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-27 12:04:03 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-27 12:04:03 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-27 12:04:03 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-27 12:04:03 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-27 12:04:03 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 12:04:03 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-27 12:04:04 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-27 12:04:04 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-27 12:04:04 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-27 12:04:05 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-27 12:04:05 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-27 12:04:05 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-27 12:04:07 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-27 12:04:07 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-27 12:04:07 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-27 12:04:08 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-27 12:04:08 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-27 12:04:08 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html
+2025-07-27 21:10:53 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 21:10:53 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:10:53 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 21:10:53 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:10:53 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:10:53 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:10:53 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:10:54 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:10:54 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:10:54 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:10:54 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:10:54 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 21:10:57 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-27 21:10:57 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:10:57 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 21:10:57 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:10:58 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:10:58 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:10:58 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:10:58 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:10:58 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:10:58 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:10:58 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:11:02 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-27 21:11:02 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:11:02 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 21:11:02 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:11:02 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:11:02 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:11:02 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:11:02 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:11:03 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:11:03 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:11:03 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:11:03 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:11:06 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 21:11:06 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:11:07 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-27 21:11:07 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:11:07 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:11:07 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:11:07 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:11:07 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:11:07 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:11:07 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:11:07 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:11:08 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:11:11 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 21:11:12 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-27 21:11:12 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 21:11:12 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:11:12 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:11:12 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:11:12 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:11:13 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:11:13 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:11:13 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:11:13 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:11:13 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:11:17 INFO  BookingPage:73 - Entered Full Name: Priya
+2025-07-27 21:11:17 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:11:17 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 21:11:17 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:11:17 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:11:17 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:11:17 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:11:18 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-27 21:11:18 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:11:18 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:11:18 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:11:18 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:11:21 INFO  BookingPage:73 - Entered Full Name: Rohan
+2025-07-27 21:11:21 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:11:22 INFO  BookingPage:95 - Entered Email: rohan@test.com
+2025-07-27 21:11:22 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:11:22 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:11:22 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:11:22 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:11:22 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:11:22 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:11:22 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:11:25 INFO  BookingPage:73 - Entered Full Name: Aman
+2025-07-27 21:11:25 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:11:25 INFO  BookingPage:95 - Entered Email: aman@test.com
+2025-07-27 21:11:26 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 21:11:26 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:11:26 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:11:26 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:11:26 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:11:26 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:11:26 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:11:30 INFO  BookingPage:73 - Entered Full Name: Abhishek
+2025-07-27 21:11:30 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-27 21:11:30 INFO  BookingPage:95 - Entered Email: abhi@test.com
+2025-07-27 21:11:30 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:11:30 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:11:31 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:11:31 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-27 21:11:31 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-27 21:11:31 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:11:31 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:11:31 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:11:31 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 21:11:34 INFO  BookingPage:73 - Entered Full Name: Aditya
+2025-07-27 21:11:34 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-27 21:11:34 WARN  BookingPage:97 - Email is empty or null
+2025-07-27 21:11:34 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 21:11:35 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-27 21:11:35 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-27 21:11:35 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-27 21:11:35 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-27 21:11:35 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-27 21:11:35 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-27 21:11:35 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:11:35 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-27 21:11:38 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-27 21:11:38 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-27 21:11:38 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-27 21:11:41 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-27 21:11:41 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-27 21:11:42 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-27 21:11:44 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-27 21:11:45 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-27 21:11:45 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-27 21:11:48 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-27 21:11:48 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-27 21:11:48 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html
+2025-07-27 21:29:52 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-27 21:29:52 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:29:53 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-27 21:29:53 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:29:53 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:29:53 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:29:53 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:29:53 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:29:53 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:29:53 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:29:53 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:29:53 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 21:29:56 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-27 21:29:56 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:29:57 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-27 21:29:57 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:29:57 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:29:57 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:29:57 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:29:57 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:29:57 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:29:57 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:29:57 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:30:00 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-27 21:30:00 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:30:00 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 21:30:01 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:30:01 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:30:01 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:30:01 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:30:01 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:30:01 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:30:01 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:30:01 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:30:01 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:30:04 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-27 21:30:05 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:30:05 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-27 21:30:05 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:30:05 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:30:05 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:30:05 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:30:05 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:30:05 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:30:05 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:30:05 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:30:06 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:30:09 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-27 21:30:09 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-27 21:30:09 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 21:30:09 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:30:09 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:30:09 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:30:09 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:30:10 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:30:10 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:30:10 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:30:10 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:30:10 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:30:13 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-27 21:30:13 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:30:13 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 21:30:14 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:30:14 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:30:14 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:30:14 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:30:14 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-27 21:30:14 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:30:14 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:30:14 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:30:14 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:30:17 INFO  BookingPage:73 - Entered Full Name: Aniket
+2025-07-27 21:30:18 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:30:18 INFO  BookingPage:95 - Entered Email: aniket@test.com
+2025-07-27 21:30:18 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:30:18 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:30:18 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:30:18 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:30:18 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:30:18 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:30:18 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:30:21 INFO  BookingPage:73 - Entered Full Name: Paarth
+2025-07-27 21:30:22 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:30:22 INFO  BookingPage:95 - Entered Email: paarth@test.com
+2025-07-27 21:30:22 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 21:30:22 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:30:22 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:30:22 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:30:22 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:30:22 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:30:23 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:30:27 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-27 21:30:27 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-27 21:30:27 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-27 21:30:27 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:30:27 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:30:27 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:30:27 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-27 21:30:27 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-27 21:30:27 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:30:27 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:30:28 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:30:28 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 21:30:31 INFO  BookingPage:73 - Entered Full Name: Divyansh
+2025-07-27 21:30:31 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-27 21:30:31 WARN  BookingPage:97 - Email is empty or null
+2025-07-27 21:30:31 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 21:30:31 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-27 21:30:31 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-27 21:30:31 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-27 21:30:31 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-27 21:30:31 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-27 21:30:31 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-27 21:30:31 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:30:32 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-27 21:30:34 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-27 21:30:35 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-27 21:30:35 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-27 21:30:37 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-27 21:30:37 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-27 21:30:38 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-27 21:30:40 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-27 21:30:41 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-27 21:30:41 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-27 21:30:43 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-27 21:30:44 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-27 21:30:44 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html
+2025-07-27 21:34:56 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-27 21:34:56 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:34:56 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-27 21:34:56 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:34:56 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:34:56 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:34:56 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:34:57 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:34:57 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:34:57 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:34:57 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:34:57 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 21:35:00 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-27 21:35:01 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:35:01 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-27 21:35:01 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:35:01 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:35:01 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:35:01 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:35:01 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:35:01 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:35:02 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:35:02 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:35:05 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-27 21:35:05 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:35:05 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 21:35:05 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:35:05 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:35:06 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:35:06 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:35:06 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:35:06 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:35:06 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:35:06 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:35:06 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:35:10 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-27 21:35:10 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:35:10 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-27 21:35:10 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:35:10 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:35:10 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:35:10 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:35:11 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:35:11 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:35:11 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:35:11 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:35:11 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:35:15 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-27 21:35:15 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-27 21:35:15 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 21:35:15 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:35:15 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:35:15 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:35:15 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:35:15 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:35:16 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:35:16 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:35:16 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:35:16 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:35:19 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-27 21:35:19 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:35:20 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 21:35:20 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:35:20 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:35:20 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:35:20 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 21:35:20 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-27 21:35:20 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:35:20 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:35:21 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:35:21 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-27 21:35:24 INFO  BookingPage:73 - Entered Full Name: Aniket
+2025-07-27 21:35:24 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:35:24 INFO  BookingPage:95 - Entered Email: aniket@test.com
+2025-07-27 21:35:24 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:35:25 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:35:25 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:35:25 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:35:25 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:35:25 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:35:25 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:35:28 INFO  BookingPage:73 - Entered Full Name: Paarth
+2025-07-27 21:35:28 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 21:35:29 INFO  BookingPage:95 - Entered Email: paarth@test.com
+2025-07-27 21:35:29 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 21:35:29 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:35:29 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:35:29 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 21:35:29 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 21:35:29 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:35:29 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:35:34 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-27 21:35:34 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-27 21:35:34 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-27 21:35:34 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 21:35:34 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 21:35:34 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 21:35:35 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-27 21:35:35 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-27 21:35:35 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 21:35:35 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 21:35:35 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:35:35 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 21:35:39 INFO  BookingPage:73 - Entered Full Name: Divyansh
+2025-07-27 21:35:39 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-27 21:35:39 WARN  BookingPage:97 - Email is empty or null
+2025-07-27 21:35:39 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 21:35:39 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-27 21:35:39 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-27 21:35:39 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-27 21:35:39 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-27 21:35:40 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-27 21:35:40 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-27 21:35:40 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 21:35:40 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-27 21:35:43 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-27 21:35:43 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-27 21:35:43 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-27 21:35:46 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-27 21:35:46 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-27 21:35:46 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-27 21:35:49 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-27 21:35:50 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-27 21:35:50 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-27 21:35:53 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-27 21:35:53 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-27 21:35:54 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html
+2025-07-27 22:16:06 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-27 22:16:06 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 22:16:06 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-27 22:16:06 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 22:16:07 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 22:16:07 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 22:16:07 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 22:16:07 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 22:16:07 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 22:16:07 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 22:16:07 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 22:16:07 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 22:16:10 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-27 22:16:10 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 22:16:10 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-27 22:16:10 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 22:16:10 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 22:16:10 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 22:16:10 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 22:16:10 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 22:16:10 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 22:16:10 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 22:16:10 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 22:16:13 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-27 22:16:13 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 22:16:13 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 22:16:13 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 22:16:13 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 22:16:13 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 22:16:13 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 22:16:14 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 22:16:14 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 22:16:14 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 22:16:14 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 22:16:14 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-27 22:16:17 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-27 22:16:17 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 22:16:17 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-27 22:16:17 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 22:16:17 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 22:16:17 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 22:16:17 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 22:16:17 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 22:16:17 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 22:16:18 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 22:16:18 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 22:16:18 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-27 22:16:21 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-27 22:16:21 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-27 22:16:21 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 22:16:21 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 22:16:21 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 22:16:21 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 22:16:21 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 22:16:21 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 22:16:21 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 22:16:21 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 22:16:22 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 22:16:22 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-27 22:16:25 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-27 22:16:25 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 22:16:25 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-27 22:16:25 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 22:16:25 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 22:16:25 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 22:16:25 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-27 22:16:25 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-27 22:16:25 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 22:16:25 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 22:16:25 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 22:16:26 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-27 22:16:29 INFO  BookingPage:73 - Entered Full Name: Aniket
+2025-07-27 22:16:29 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 22:16:29 INFO  BookingPage:95 - Entered Email: aniket@test.com
+2025-07-27 22:16:29 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 22:16:29 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 22:16:29 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 22:16:29 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 22:16:29 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 22:16:29 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 22:16:29 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 22:16:32 INFO  BookingPage:73 - Entered Full Name: Paarth
+2025-07-27 22:16:32 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-27 22:16:32 INFO  BookingPage:95 - Entered Email: paarth@test.com
+2025-07-27 22:16:32 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 22:16:32 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 22:16:32 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 22:16:32 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-27 22:16:32 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-27 22:16:32 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 22:16:32 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 22:16:36 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-27 22:16:36 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-27 22:16:36 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-27 22:16:36 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-27 22:16:36 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-27 22:16:36 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-27 22:16:36 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-27 22:16:36 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-27 22:16:36 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-27 22:16:36 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-27 22:16:36 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 22:16:36 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-27 22:16:39 INFO  BookingPage:73 - Entered Full Name: Divyansh
+2025-07-27 22:16:39 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-27 22:16:39 WARN  BookingPage:97 - Email is empty or null
+2025-07-27 22:16:39 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-27 22:16:39 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-27 22:16:39 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-27 22:16:39 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-27 22:16:40 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-27 22:16:40 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-27 22:16:40 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-27 22:16:40 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-27 22:16:40 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-27 22:16:42 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-27 22:16:42 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-27 22:16:43 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-27 22:16:45 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-27 22:16:45 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-27 22:16:45 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-27 22:16:48 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-27 22:16:48 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-27 22:16:49 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-27 22:16:51 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-27 22:16:51 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-27 22:16:52 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html
+2025-07-28 12:13:06 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-28 12:13:06 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:13:06 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-28 12:13:07 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:13:07 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:13:07 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:13:07 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 12:13:07 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:13:07 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:13:07 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:13:07 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:13:07 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-28 12:13:09 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-28 12:13:09 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:13:09 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-28 12:13:09 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:13:09 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:13:09 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:13:09 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 12:13:09 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:13:09 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:13:09 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:13:09 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:13:11 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-28 12:13:11 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:13:11 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-28 12:13:12 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:13:12 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:13:12 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:13:12 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 12:13:12 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:13:12 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:13:12 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:13:12 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:13:12 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-28 12:13:15 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-28 12:13:15 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:13:15 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-28 12:13:15 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:13:15 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:13:15 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:13:15 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 12:13:15 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:13:15 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:13:15 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:13:15 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:13:16 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-28 12:13:18 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-28 12:13:18 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-28 12:13:18 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-28 12:13:18 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:13:18 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:13:18 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:13:18 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 12:13:18 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:13:18 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:13:18 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:13:18 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:13:18 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-28 12:13:20 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-28 12:13:21 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:13:21 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-28 12:13:21 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:13:21 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:13:21 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:13:21 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 12:13:21 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-28 12:13:21 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:13:21 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:13:21 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:13:21 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-28 12:13:23 INFO  BookingPage:73 - Entered Full Name: Aniket
+2025-07-28 12:13:23 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:13:23 INFO  BookingPage:95 - Entered Email: aniket@test.com
+2025-07-28 12:13:23 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:13:24 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:13:24 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 12:13:24 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:13:24 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:13:24 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:13:24 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:13:26 INFO  BookingPage:73 - Entered Full Name: Paarth
+2025-07-28 12:13:26 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:13:26 INFO  BookingPage:95 - Entered Email: paarth@test.com
+2025-07-28 12:13:26 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-28 12:13:26 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:13:26 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:13:26 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 12:13:26 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:13:26 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:13:26 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:13:29 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-28 12:13:29 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-28 12:13:29 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-28 12:13:29 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:13:29 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:13:29 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:13:29 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-28 12:13:29 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-28 12:13:29 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:13:29 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:13:29 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:13:29 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-28 12:13:31 INFO  BookingPage:73 - Entered Full Name: Divyansh
+2025-07-28 12:13:31 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-28 12:13:31 WARN  BookingPage:97 - Email is empty or null
+2025-07-28 12:13:31 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-28 12:13:31 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-28 12:13:32 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-28 12:13:32 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-28 12:13:32 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-28 12:13:32 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-28 12:13:32 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-28 12:13:32 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:13:32 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-28 12:13:34 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-28 12:13:34 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-28 12:13:34 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-28 12:13:36 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-28 12:13:36 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-28 12:13:36 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-28 12:13:38 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-28 12:13:38 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-28 12:13:38 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-28 12:13:40 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-28 12:13:40 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-28 12:13:40 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html
+2025-07-28 12:19:18 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-28 12:19:18 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:19:18 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-28 12:19:18 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:19:18 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:19:18 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:19:18 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 12:19:18 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:19:19 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:19:19 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:19:19 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:19:19 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-28 12:19:20 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-28 12:19:21 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:19:21 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-28 12:19:21 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:19:21 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:19:21 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:19:21 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 12:19:21 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:19:21 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:19:21 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:19:21 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:19:23 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-28 12:19:23 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:19:23 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-28 12:19:23 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:19:23 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:19:23 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:19:23 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 12:19:23 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:19:23 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:19:23 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:19:24 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:19:24 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-28 12:19:26 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-28 12:19:26 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:19:26 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-28 12:19:26 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:19:26 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:19:26 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:19:26 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 12:19:26 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:19:26 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:19:26 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:19:26 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:19:27 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-28 12:19:29 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-28 12:19:29 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-28 12:19:29 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-28 12:19:29 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:19:29 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:19:29 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:19:29 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 12:19:29 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:19:29 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:19:29 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:19:29 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:19:29 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-28 12:19:31 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-28 12:19:31 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:19:32 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-28 12:19:32 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:19:32 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:19:32 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:19:32 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 12:19:32 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-28 12:19:32 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:19:32 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:19:32 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:19:32 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-28 12:19:34 INFO  BookingPage:73 - Entered Full Name: Aniket
+2025-07-28 12:19:34 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:19:34 INFO  BookingPage:95 - Entered Email: aniket@test.com
+2025-07-28 12:19:34 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:19:34 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:19:35 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 12:19:35 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:19:35 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:19:35 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:19:35 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:19:37 INFO  BookingPage:73 - Entered Full Name: Paarth
+2025-07-28 12:19:37 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 12:19:37 INFO  BookingPage:95 - Entered Email: paarth@test.com
+2025-07-28 12:19:37 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-28 12:19:37 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:19:37 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:19:37 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 12:19:37 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 12:19:37 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:19:37 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:19:40 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-28 12:19:40 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-28 12:19:40 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-28 12:19:40 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 12:19:40 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 12:19:40 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 12:19:40 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-28 12:19:40 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-28 12:19:40 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 12:19:40 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 12:19:40 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:19:40 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-28 12:19:42 INFO  BookingPage:73 - Entered Full Name: Divyansh
+2025-07-28 12:19:42 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-28 12:19:42 WARN  BookingPage:97 - Email is empty or null
+2025-07-28 12:19:42 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-28 12:19:42 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-28 12:19:42 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-28 12:19:42 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-28 12:19:42 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-28 12:19:42 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-28 12:19:43 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-28 12:19:43 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 12:19:43 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-28 12:19:44 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-28 12:19:44 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-28 12:19:44 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-28 12:19:46 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-28 12:19:46 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-28 12:19:46 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-28 12:19:48 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-28 12:19:48 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-28 12:19:49 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-28 12:19:50 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-28 12:19:50 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-28 12:19:51 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html
+2025-07-28 13:11:23 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-28 13:11:23 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 13:11:23 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-28 13:11:23 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 13:11:23 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 13:11:23 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 13:11:23 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 13:11:23 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 13:11:23 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 13:11:23 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 13:11:23 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 13:11:23 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-28 13:11:25 WARN  BookingPage:75 - Full Name is empty or null
+2025-07-28 13:11:25 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 13:11:25 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-28 13:11:25 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 13:11:25 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 13:11:25 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 13:11:25 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 13:11:25 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 13:11:25 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 13:11:26 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 13:11:26 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 13:11:27 INFO  BookingPage:73 - Entered Full Name: 12345
+2025-07-28 13:11:27 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 13:11:27 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-28 13:11:28 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 13:11:28 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 13:11:28 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 13:11:28 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 13:11:28 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 13:11:28 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 13:11:28 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 13:11:28 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 13:11:28 ERROR BookingPage:197 - Validation FAILED for field Name: expected 'Please enter a valid name', but got 'Your Booking has been Confirmed..'
+2025-07-28 13:11:30 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-28 13:11:30 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 13:11:30 INFO  BookingPage:95 - Entered Email: testmail.com
+2025-07-28 13:11:30 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 13:11:30 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 13:11:30 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 13:11:30 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 13:11:31 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 13:11:31 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 13:11:31 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 13:11:31 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 13:11:31 ERROR BookingPage:197 - Validation FAILED for field Email: expected 'Please enter a valid email', but got 'Your Booking has been Confirmed..'
+2025-07-28 13:11:33 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-28 13:11:33 INFO  BookingPage:84 - Entered Phone Number: consumer
+2025-07-28 13:11:33 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-28 13:11:33 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 13:11:33 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 13:11:33 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 13:11:33 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 13:11:33 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 13:11:33 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 13:11:33 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 13:11:33 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 13:11:33 ERROR BookingPage:197 - Validation FAILED for field Phone: expected 'Please enter a valid phone number', but got 'Your Booking has been Confirmed..'
+2025-07-28 13:11:35 INFO  BookingPage:73 - Entered Full Name: Anurag
+2025-07-28 13:11:35 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 13:11:36 INFO  BookingPage:95 - Entered Email: valid@mail.com
+2025-07-28 13:11:36 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 13:11:36 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 13:11:36 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 13:11:36 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30
+2025-07-28 13:11:36 INFO  BookingPage:141 - Entered Pickup Time: 25:67:92
+2025-07-28 13:11:36 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 13:11:36 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 13:11:36 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 13:11:36 ERROR BookingPage:197 - Validation FAILED for field Pickup Time: expected 'Please enter a valid pickup time', but got 'Your Booking has been Confirmed..'
+2025-07-28 13:11:38 INFO  BookingPage:73 - Entered Full Name: Aniket
+2025-07-28 13:11:38 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 13:11:38 INFO  BookingPage:95 - Entered Email: aniket@test.com
+2025-07-28 13:11:38 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 13:11:38 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 13:11:38 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 13:11:38 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 13:11:39 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 13:11:39 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 13:11:39 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 13:11:41 INFO  BookingPage:73 - Entered Full Name: Paarth
+2025-07-28 13:11:41 INFO  BookingPage:84 - Entered Phone Number: 9876543210
+2025-07-28 13:11:41 INFO  BookingPage:95 - Entered Email: paarth@test.com
+2025-07-28 13:11:41 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-28 13:11:41 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 13:11:41 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 13:11:41 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-28
+2025-07-28 13:11:41 INFO  BookingPage:141 - Entered Pickup Time: 09:30
+2025-07-28 13:11:41 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 13:11:41 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 13:11:44 INFO  BookingPage:73 - Entered Full Name: Mouli
+2025-07-28 13:11:44 INFO  BookingPage:84 - Entered Phone Number: 9.87654321E9
+2025-07-28 13:11:44 INFO  BookingPage:95 - Entered Email: mouli@test.com
+2025-07-28 13:11:44 INFO  BookingPage:105 - Selected Trip: Long
+2025-07-28 13:11:44 INFO  BookingPage:116 - Selected Cab: Mini
+2025-07-28 13:11:44 INFO  BookingPage:123 - Selected Cab Type: AC
+2025-07-28 13:11:44 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-30T00:00
+2025-07-28 13:11:44 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T10:00
+2025-07-28 13:11:44 INFO  BookingPage:148 - Selected Passenger Count: 2
+2025-07-28 13:11:44 INFO  BookingPage:156 - Trip Type: Oneway
+2025-07-28 13:11:44 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 13:11:44 INFO  BookingPage:170 - Confirmation Message: Your Booking has been Confirmed..
+2025-07-28 13:11:46 INFO  BookingPage:73 - Entered Full Name: Divyansh
+2025-07-28 13:11:46 INFO  BookingPage:84 - Entered Phone Number: 9.991122334E9
+2025-07-28 13:11:46 WARN  BookingPage:97 - Email is empty or null
+2025-07-28 13:11:46 INFO  BookingPage:108 - Selected Trip: Local
+2025-07-28 13:11:46 INFO  BookingPage:116 - Selected Cab: Micro
+2025-07-28 13:11:46 INFO  BookingPage:123 - Selected Cab Type: Non-Ac
+2025-07-28 13:11:46 INFO  BookingPage:132 - Entered Pickup Date: 2025-07-31T00:00
+2025-07-28 13:11:46 INFO  BookingPage:141 - Entered Pickup Time: 1899-12-31T12:00
+2025-07-28 13:11:46 INFO  BookingPage:148 - Selected Passenger Count: 3
+2025-07-28 13:11:46 INFO  BookingPage:159 - Trip Type: Roundtrip
+2025-07-28 13:11:47 INFO  BookingPage:165 - Clicked Book Now button
+2025-07-28 13:11:47 INFO  BookingPage:225 - Email missing error text: Please enter the email
+2025-07-28 13:11:48 INFO  ServicesPage:24 - Attempting to click on cab type link: mini
+2025-07-28 13:11:48 INFO  ServicesPage:29 - Clicked on Mini cab link
+2025-07-28 13:11:48 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/mini.html
+2025-07-28 13:11:50 INFO  ServicesPage:24 - Attempting to click on cab type link: micro
+2025-07-28 13:11:50 INFO  ServicesPage:33 - Clicked on Micro cab link
+2025-07-28 13:11:50 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/micro.html
+2025-07-28 13:11:52 INFO  ServicesPage:24 - Attempting to click on cab type link: sedan
+2025-07-28 13:11:52 INFO  ServicesPage:37 - Clicked on Sedan cab link
+2025-07-28 13:11:52 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/sedan.html
+2025-07-28 13:11:55 INFO  ServicesPage:24 - Attempting to click on cab type link: suv
+2025-07-28 13:11:55 INFO  ServicesPage:41 - Clicked on Suv cab link
+2025-07-28 13:11:55 INFO  ServicesPage:51 - Current page URL: https://webapps.tekstac.com/SeleniumApp2/CallTaxiService/suv.html

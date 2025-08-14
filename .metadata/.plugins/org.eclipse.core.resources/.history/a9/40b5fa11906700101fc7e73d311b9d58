@@ -1,0 +1,5 @@
+package com.calltaxi.config;
+
+public class ConfigReader {
+
+}

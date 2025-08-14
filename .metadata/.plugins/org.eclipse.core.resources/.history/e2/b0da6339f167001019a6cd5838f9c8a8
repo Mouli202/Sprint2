@@ -1,0 +1,20 @@
+WebDriver driver;
+
+public ServicesPage(WebDriver driver) {
+    this.driver = driver;
+}
+
+public void clickCabLink(String cabType) {
+    // cabType should be one of: Mini, Micro, Sedan, Suv
+    String xpath = "//a[text()='" + capitalize(cabType) + "']";
+    driver.findElement(By.xpath(xpath)).click();
+}
+
+public String getCurrentURL() {
+    return driver.getCurrentUrl();
+}
+
+private String capitalize(String str) {
+    if (str == null || str.isEmpty()) return str;
+    return str.substring(0, 1).toUpperCase() + str.substring(1).toLowerCase();
+}

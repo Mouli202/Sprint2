@@ -1,0 +1,120 @@
+package com.calltaxi.pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.Select;
+
+public class BookingPage {
+
+	WebDriver driver;
+
+	public BookingPage(WebDriver driver) {
+	    this.driver = driver;
+	}
+
+	// Utility to match dropdown text
+	private String normalizeOption(String input) {
+	    if (input == null) return "";
+	    return input.trim();
+	}
+
+	// Form Fill Methods
+	public void enterFullName(String name) {
+	    WebElement el = driver.findElement(By.id("fullname"));
+	    el.clear();
+	    if (name != null && !name.trim().isEmpty())
+	        el.sendKeys(name);
+	}
+
+	public void enterPhone(String phone) {
+	    WebElement el = driver.findElement(By.id("phonenumber"));
+	    el.clear();
+	    if (phone != null) el.sendKeys(phone);
+	}
+
+	public void enterEmail(String email) {
+	    WebElement el = driver.findElement(By.id("email"));
+	    el.clear();
+	    if (email != null) el.sendKeys(email);
+	}
+
+	public void selectTrip(String type) {
+	    if (type == null) return;
+	    if (type.equalsIgnoreCase("long")) driver.findElement(By.id("long")).click();
+	    else if (type.equalsIgnoreCase("local")) driver.findElement(By.id("local")).click();
+	}
+
+	public void selectCab(String cab) {
+	    if (cab != null && !cab.trim().isEmpty()) {
+	        new Select(driver.findElement(By.id("cabselect")))
+	            .selectByVisibleText(normalizeOption(cab).substring(0, 1) + normalizeOption(cab).substring(1).toLowerCase());
+	    }
+	}
+
+	public void selectCabType(String cabType) {
+	    if (cabType != null && !cabType.trim().isEmpty()) {
+	        new Select(driver.findElement(By.id("cabType")))
+	            .selectByVisibleText(normalizeOption(cabType));
+	    }
+	}
+
+	public void enterPickupDate(String date) {
+	    WebElement el = driver.findElement(By.id("pickupdate"));
+	    el.clear();
+	    if (date != null) el.sendKeys(date);
+	}
+
+	public void enterPickupTime(String time) {
+	    WebElement el = driver.findElement(By.id("pickuptime"));
+	    el.clear();
+	    if (time != null) el.sendKeys(time);
+	}
+
+	public void selectPassengerCount(String count) {
+	    if (count != null && !count.trim().isEmpty()) {
+	        new Select(driver.findElement(By.id("passenger")))
+	            .selectByVisibleText(count);
+	    }
+	}
+
+	public void chooseTripType(String tripType) {
+	    if (tripType == null) return;
+	    if (tripType.equalsIgnoreCase("oneway")) driver.findElement(By.id("oneway")).click();
+	    else if (tripType.equalsIgnoreCase("roundtrip")) driver.findElement(By.id("roundtrip")).click();
+	}
+
+	public void clickBookNow() {
+	    driver.findElement(By.id("submitted")).click();
+	}
+
+	// Error and Confirmation Message Retrieval
+	public String getConfirmationMessage() {
+	    return driver.findElement(By.id("confirm")).getText();
+	}
+
+	public String getNameError() {
+	    return driver.findElement(By.id("invalidname")).getText();
+	}
+
+	public String getPhoneError() {
+	    return driver.findElement(By.id("invalidphno")).getText();
+	}
+
+	public String getEmailError() {
+	    return driver.findElement(By.id("invalidemail")).getText();
+	}
+
+	public String getTripError() {
+	    return driver.findElement(By.id("invalidtrip")).getText();
+	}
+
+	public String getCabError() {
+	    return driver.findElement(By.id("invalidcab")).getText();
+	}
+
+	public String getPassengerError() {
+	    return driver.findElement(By.id("invalidcount")).getText();
+	}
+
+}

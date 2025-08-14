@@ -1,0 +1,23 @@
+package com.calltaxi.pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+
+public class ServicesPage {
+
+    WebDriver driver;
+
+    public ServicesPage(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    public void clickCabLink(String cabType) {
+        String href = cabType.toLowerCase() + ".html";  // e.g. mini → mini.html
+        driver.findElement(By.cssSelector("a[href='" + href + "']")).click();
+    }
+
+
+    public String getCurrentURL() {
+        return driver.getCurrentUrl();
+    }
+}

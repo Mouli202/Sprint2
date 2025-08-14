@@ -1,0 +1,43 @@
+package com.calltaxi.pages;
+
+import org.openqa.selenium.*;
+
+public class ServicesPage {
+	
+	WebDriver driver;
+
+	// POM locators
+	private final By miniCabLink = By.cssSelector("a[href='mini.html']");
+	private final By microCabLink = By.cssSelector("a[href='micro.html']");
+	private final By sedanCabLink = By.cssSelector("a[href='sedan.html']");
+	private final By suvCabLink = By.cssSelector("a[href='suv.html']");
+
+	public ServicesPage(WebDriver driver) {
+	    this.driver = driver;
+	}
+
+	public void clickCabLink(String cabType) {
+	    switch (cabType.toLowerCase().trim()) {
+	        case "mini":
+	            driver.findElement(miniCabLink).click();
+	            break;
+	        case "micro":
+	            driver.findElement(microCabLink).click();
+	            break;
+	        case "sedan":
+	            driver.findElement(sedanCabLink).click();
+	            break;
+	        case "suv":
+	            driver.findElement(suvCabLink).click();
+	            break;
+	        default:
+	            throw new IllegalArgumentException("Invalid cab type: " + cabType);
+	    }
+	}
+
+	public String getCurrentURL() {
+	    return driver.getCurrentUrl();
+	}
+
+
+}

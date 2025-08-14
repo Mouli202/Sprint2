@@ -1,0 +1,33 @@
+package com.calltaxi.hooks;
+
+import org.openqa.selenium.WebDriver;
+
+import com.calltaxi.base.DriverFactory;
+import com.calltaxi.config.ConfigReader;
+
+import io.cucumber.java.After;
+import io.cucumber.java.Before;
+import io.cucumber.java.Scenario;
+
+public class Hooks {
+
+    private WebDriver driver;
+
+    @Before
+    public void setUp() {
+        driver = DriverFactory.initDriver();
+        String baseUrl = ConfigReader.getProperty("baseUrl");
+        driver.get(baseUrl);
+    }
+
+    @After
+    public void tearDown(Scenario scenario) {
+        if (scenario.isFailed()) {
+            System.out.println("❌ Scenario Failed: " + scenario.getName());
+            // Screenshot logic can be added here if needed
+        } else {
+            System.out.println("✅ Scenario Passed: " + scenario.getName());
+        }
+        DriverFactory.quitDriver();
+    }
+}

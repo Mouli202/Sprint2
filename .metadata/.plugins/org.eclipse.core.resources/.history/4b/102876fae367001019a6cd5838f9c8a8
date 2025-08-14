@@ -1,0 +1,52 @@
+package com.calltaxi.stepdefinitions;
+
+import org.junit.Assert;
+import org.openqa.selenium.WebDriver;
+
+import com.calltaxi.base.DriverFactory;
+import com.calltaxi.pages.BookingPage;
+
+import io.cucumber.java.en.*;
+
+public class BookingStepsExcel {
+
+    WebDriver driver;
+    BookingPage bookingPage;
+
+    @Given("user is on the booking page")
+    public void user_is_on_the_booking_page() {
+        driver = DriverFactory.getDriver();
+        bookingPage = new BookingPage(driver);
+    }
+
+    @When("user fills the form with name {string}, phone {string}, email {string}, trip {string}, cab {string}, cab type {string}, date {string}, time {string}, passenger {string}, and trip type {string}")
+    public void user_fills_form(String name, String phone, String email, String trip, String cab, String cabType, String date, String time, String passenger, String tripType) {
+        bookingPage.enterFullName(name);
+        bookingPage.enterPhone(phone);
+        bookingPage.enterEmail(email);
+        bookingPage.selectTrip(trip);
+        bookingPage.selectCab(cab);
+        bookingPage.selectCabType(cabType);
+        bookingPage.enterPickupDate(date);
+        bookingPage.enterPickupTime(time);
+        bookingPage.selectPassengerCount(passenger);
+        bookingPage.chooseTripType(tripType);
+    }
+
+    @When("user submits the form")
+    public void user_submits_the_form() {
+        bookingPage.clickBookNow();
+    }
+
+    @Then("booking confirmation should appear with message {string}")
+    public void booking_confirmation_should_appear(String expectedMsg) {
+        String actualMsg = bookingPage.getConfirmationMessage();
+        Assert.assertTrue("Expected message not found", actualMsg.contains(expectedMsg));
+    }
+
+    @Then("an email error message should appear saying {string}")
+    public void email_error_message_should_appear(String expectedError) {
+        String actualError = bookingPage.getEmailError();
+        Assert.assertTrue("Expected error not found", actualError.contains(expectedError));
+    }
+}

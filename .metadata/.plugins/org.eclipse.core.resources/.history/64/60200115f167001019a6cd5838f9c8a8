@@ -1,0 +1,89 @@
+package com.calltaxi.pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.Select;
+
+public class BookingPage {
+
+	WebDriver driver;
+
+	public BookingPage(WebDriver driver) {
+	    this.driver = driver;
+	}
+
+	public void enterFullName(String name) {
+	    driver.findElement(By.id("fullname")).clear();
+	    driver.findElement(By.id("fullname")).sendKeys(name);
+	}
+
+	public void enterPhone(String phone) {
+	    driver.findElement(By.id("phonenumber")).clear();
+	    driver.findElement(By.id("phonenumber")).sendKeys(phone);
+	}
+
+	public void enterEmail(String email) {
+	    driver.findElement(By.id("email")).clear();
+	    driver.findElement(By.id("email")).sendKeys(email);
+	}
+
+	public void selectTrip(String type) {
+	    if (type.equalsIgnoreCase("long"))
+	        driver.findElement(By.id("long")).click();
+	    else if (type.equalsIgnoreCase("local"))
+	        driver.findElement(By.id("local")).click();
+	}
+
+	public void selectCab(String cab) {
+	    new Select(driver.findElement(By.id("cabselect"))).selectByVisibleText(cab.toLowerCase());
+	}
+
+	public void selectCabType(String cabType) {
+	    new Select(driver.findElement(By.id("cabType"))).selectByVisibleText(cabType.toLowerCase());
+	}
+
+	public void enterPickupDate(String date) {
+	    driver.findElement(By.id("pickupdate")).clear();
+	    driver.findElement(By.id("pickupdate")).sendKeys(date);
+	}
+
+	public void enterPickupTime(String time) {
+	    driver.findElement(By.id("pickuptime")).clear();
+	    driver.findElement(By.id("pickuptime")).sendKeys(time);
+	}
+
+	public void selectPassengerCount(String count) {
+	    new Select(driver.findElement(By.id("passenger"))).selectByVisibleText(count);
+	}
+
+	public void chooseTripType(String tripType) {
+	    if (tripType.equalsIgnoreCase("oneway"))
+	        driver.findElement(By.id("oneway")).click();
+	    else if (tripType.equalsIgnoreCase("roundtrip"))
+	        driver.findElement(By.id("roundtrip")).click();
+	}
+
+	public void clickBookNow() {
+	    driver.findElement(By.id("submitted")).click();
+	}
+
+	public String getConfirmationMessage() {
+	    return driver.findElement(By.id("confirm")).getText();
+	}
+
+	public String getEmailError() {
+	    return driver.findElement(By.id("invalidemail")).getText();
+	}
+
+	public String getNameError() {
+	    return driver.findElement(By.id("invalidname")).getText();
+	}
+
+	public String getTripError() {
+	    return driver.findElement(By.id("invalidtrip")).getText();
+	}
+
+	public String getPassengerError() {
+	    return driver.findElement(By.id("invalidcount")).getText();
+	}
+}

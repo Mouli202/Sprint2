@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" >
+   <listeners>   
+   <!-- Add the Listener with the name name 'ExtentReportListener'  -->
+    <listener class-name = "ExtentReportListener"/>
+    
+  </listeners>
+  
+  <test name="Test">
+    <classes>
+        <!-- Add the class name to be tested -->
+        <class name="TestCustomerRegistration"/>
+  
+     </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,78 @@
+package com.calltaxi.hooks;
+
+import java.io.File;
+import java.io.IOException;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+
+import com.calltaxi.base.DriverFactory;
+import com.aventstack.extentreports.*;
+import com.aventstack.extentreports.reporter.ExtentSparkReporter;
+
+import io.cucumber.java.*;
+
+import org.apache.commons.io.FileUtils;
+import org.openqa.selenium.*;
+
+public class Hooks {
+
+	private static ExtentReports extent;
+	private static ExtentTest scenarioTest;
+	private static final String reportPath = "target/ExtentReport.html";
+
+	// Initialize Extent report before all scenarios
+	@BeforeAll
+	public static void setupReport() {
+		ExtentSparkReporter spark = new ExtentSparkReporter(reportPath);
+		spark.config().setDocumentTitle("Cab Booking - Automation Report");
+		spark.config().setReportName("Test Execution Summary");
+		
+		extent = new ExtentReports();
+		extent.attachReporter(spark);
+		extent.setSystemInfo("Environment", "QA");
+		extent.setSystemInfo("Project", "CallTaxiService");
+		extent.setSystemInfo("Tester", "Abhishek Singh");
+	}
+
+	// Before each scenario: launch browser and create test log
+	@Before
+	public void launchBrowser(Scenario scenario) {
+	    DriverFactory.initDriver();  // Launch WebDriver from central utility
+	    scenarioTest = extent.createTest(scenario.getName());
+	}
+
+	// After each step: if failed, take screenshot
+	@AfterStep
+	public void captureFailureScreenshot(Scenario scenario) {
+	    if (scenario.isFailed()) {
+	        TakesScreenshot ts = (TakesScreenshot) DriverFactory.getDriver();
+	        File src = ts.getScreenshotAs(OutputType.FILE);
+	        String screenshotPath = "target/screenshots/Failure_" + getTimeStamp() + ".png";
+
+	        try {
+	            FileUtils.copyFile(src, new File(screenshotPath));
+	            scenario.attach(FileUtils.readFileToByteArray(src), "image/png", "Failure Screenshot");
+	            scenarioTest.fail("Step failed").addScreenCaptureFromPath(screenshotPath);
+	        } catch (IOException e) {
+	            e.printStackTrace();
+	        }
+	    }
+	}
+
+	// After each scenario: close browser
+	@After
+	public void tearDown() {
+	    DriverFactory.quitDriver();
+	}
+
+	// Final flush of report after all scenarios
+	@AfterAll
+	public static void tearDownReport() {
+	    extent.flush();
+	}
+
+	// Utility to generate timestamp
+	private String getTimeStamp() {
+	    return new SimpleDateFormat("yyyyMMddHHmmss").format(new Date());
+	}
+}

@@ -1,0 +1,199 @@
+package com.calltaxi.pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.TimeoutException;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+import com.aventstack.extentreports.Status;
+import com.calltaxi.utils.Reports;
+import com.aventstack.extentreports.ExtentTest;
+
+public class BookingPage {
+
+	WebDriver driver;
+	private WebDriverWait wait;
+	ExtentTest test;
+
+	// Page Object Locators (POM)
+	By fullName = By.id("fullname");
+	By phoneNumber = By.id("phonenumber");
+	By emailField = By.id("email");
+	By tripLong = By.id("long");
+	By tripLocal = By.id("local");
+	By cabSelect = By.id("cabselect");
+	By cabType = By.id("cabType");
+	By pickupDate = By.id("pickupdate");
+	By pickupTime = By.id("pickuptime");
+	By passengerCount = By.id("passenger");
+	By tripTypeOneway = By.id("oneway");
+	By tripTypeRoundtrip = By.id("roundtrip");
+	By bookNowButton = By.id("submitted");
+
+	// Error & Confirmation Elements
+	By emailError = By.id("confirm");
+	By nameError = By.id("invalidname");
+	By phoneError = By.id("invalidphno");
+	By emailMissingError = By.id("invalidemail");
+	By tripError = By.id("invalidtrip");
+	By cabError = By.id("invalidcab");
+	By passengerError = By.id("invalidcount");
+	By confirmationMessage = By.id("confirm");
+
+	public BookingPage(WebDriver driver, ExtentTest test) {
+		this.driver = driver;
+		this.test = test;
+		this.wait = new WebDriverWait(driver, java.time.Duration.ofSeconds(10));
+	}
+	// Utility to match dropdown text
+	private String normalizeOption(String input) {
+	    if (input == null) return "";
+	    return input.trim();
+	}
+
+	// Form Fill Methods
+	public void enterFullName(String name) {
+	    WebElement el = driver.findElement(fullName);
+	    el.clear();
+	    if (name != null && !name.trim().isEmpty())
+	        el.sendKeys(name);
+	}
+
+	public void enterPhone(String phone) {
+	    WebElement el = driver.findElement(phoneNumber);
+	    el.clear();
+	    if (phone != null) el.sendKeys(phone);
+	}
+
+	public void enterEmail(String email) {
+	    WebElement el = driver.findElement(emailField);
+	    el.clear();
+	    if (email != null) el.sendKeys(email);
+	}
+
+	public void selectTrip(String type) {
+	    if (type == null) return;
+	    if (type.equalsIgnoreCase("long")) driver.findElement(tripLong).click();
+	    else if (type.equalsIgnoreCase("local")) driver.findElement(tripLocal).click();
+	}
+
+	public void selectCab(String cab) {
+	    if (cab != null && !cab.trim().isEmpty()) {
+	        new Select(driver.findElement(cabSelect))
+	            .selectByVisibleText(normalizeOption(cab).substring(0, 1) + normalizeOption(cab).substring(1).toLowerCase());
+	    }
+	}
+
+	public void selectCabType(String cabTypeStr) {
+	    if (cabTypeStr != null && !cabTypeStr.trim().isEmpty()) {
+	        new Select(driver.findElement(cabType))
+	            .selectByVisibleText(normalizeOption(cabTypeStr));
+	    }
+	}
+
+	public void enterPickupDate(String date) {
+	    WebElement el = driver.findElement(pickupDate);
+	    el.clear();
+	    if (date != null) el.sendKeys(date);
+	}
+
+	public void enterPickupTime(String time) {
+	    WebElement el = driver.findElement(pickupTime);
+	    el.clear();
+	    if (time != null) el.sendKeys(time);
+	}
+
+	public void selectPassengerCount(String count) {
+	    if (count != null && !count.trim().isEmpty()) {
+	        new Select(driver.findElement(passengerCount))
+	            .selectByVisibleText(count);
+	    }
+	}
+
+	public void chooseTripType(String tripType) {
+	    if (tripType == null) return;
+	    if (tripType.equalsIgnoreCase("oneway")) driver.findElement(tripTypeOneway).click();
+	    else if (tripType.equalsIgnoreCase("roundtrip")) driver.findElement(tripTypeRoundtrip).click();
+	}
+
+	public void clickBookNow() {
+	    driver.findElement(bookNowButton).click();
+	}
+
+	// Error and Confirmation Message Retrieval
+	public String getConfirmationMessage() {
+	    return driver.findElement(confirmationMessage).getText();
+	}
+
+	public String getNameError() {
+	    return driver.findElement(nameError).getText();
+	}
+
+	public String getPhoneError() {
+	    return driver.findElement(phoneError).getText();
+	}
+
+	public boolean getEmailError(String expected) {
+		boolean actResult = false;
+		try {
+			wait.until(ExpectedConditions.visibilityOfElementLocated(emailError));
+			WebElement errorElement = driver.findElement(emailError);
+			String text = errorElement.getText().trim();
+		    if (text.equalsIgnoreCase("Your Booking has been Confirmed..")) {
+		        // Bug: Booking accepted invalid email
+		        Reports.generateReport(driver, test, Status.FAIL,
+		            "Bug: Booking confirmed with invalid email. Message shown: '" + text + "'");
+		    } else if (text.equalsIgnoreCase(expected)) {
+		        actResult = true;
+		        Reports.generateReport(driver, test, Status.PASS,
+		            "Correct email error shown: '" + text + "'");
+		    } else {
+		        Reports.generateReport(driver, test, Status.FAIL,
+		            "Unexpected message under confirm: '" + text + "'");
+		    }
+
+		} catch (TimeoutException te) {
+		    Reports.generateReport(driver, test, Status.FAIL,
+		        "No message found in email error area (Timeout)");
+		}
+
+		// If not successful, attach screenshot
+		if (!actResult) {
+		    String screenshotPath = Reports.captureScreenshot(driver, "Invalid_Email_Error");
+		    test.info("Screenshot on email error")
+		        .addScreenCaptureFromPath(screenshotPath);
+		}
+
+		return actResult;
+
+
+	}
+
+	public String getEmailMissing() {
+		WebElement errorElement = driver.findElement(emailMissingError);
+	    String text = errorElement.getText().trim();
+
+	    if (text.isEmpty()) {
+	        text = errorElement.getAttribute("innerText");
+	        if (text == null || text.isEmpty()) {
+	            text = errorElement.getAttribute("textContent");
+	        }
+	    }
+	    return text;
+	}
+
+	public String getTripError() {
+	    return driver.findElement(tripError).getText();
+	}
+
+	public String getCabError() {
+	    return driver.findElement(cabError).getText();
+	}
+
+	public String getPassengerError() {
+	    return driver.findElement(passengerError).getText();
+	}
+}

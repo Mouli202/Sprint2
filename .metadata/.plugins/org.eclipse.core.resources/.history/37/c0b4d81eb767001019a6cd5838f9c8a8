@@ -1,0 +1,13 @@
+Feature: Cab Booking Form Submission
+
+  Scenario: Submit booking form with all valid data
+    Given user is on the booking page
+    When user enters valid booking details
+    And clicks the Submit button
+    Then booking confirmation should be displayed
+
+  Scenario: Submit booking form with missing email
+    Given user is on the booking page
+    When user enters name and phone but leaves email blank
+    And clicks the Submit button
+    Then an error message for email should be displayed
